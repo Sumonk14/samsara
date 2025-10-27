@@ -1,0 +1,14 @@
+.footer{
+    padding: 2rem;
+    text-align: center;
+    background-color: #fcfdfe;
+    color: #000000;
+    font-size: 0.9rem;
+    border-top: 1px solid #222;
+}
+
+.footer-note{
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: #000000;
+}
