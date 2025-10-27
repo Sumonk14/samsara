@@ -12,9 +12,9 @@ const Contact = () => {
             </a>
 
             <div className="socail-links">
-                <a href="">Github</a><br></br>
+                <a href="https://github.com/Sumonk14">Github</a><br></br>
                 <br></br>
-                <a href="" target="_blank">LinkdinIn</a>
+                <a href="https://www.linkedin.com/in/sumit2singh/" target="_blank">LinkdinIn</a>
             </div>
         </section>
     );

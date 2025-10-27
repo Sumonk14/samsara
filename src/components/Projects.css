@@ -18,12 +18,12 @@
 }
 
 .project-card{
-  background-color: #343737;
+  background-color: #04d09a;
   border: 1px solid #333;
   padding: 2rem;
   border-radius: 8px;
   width: 280px;
-  box-shadow: 0 0 10px rgba(225, 225, 225, 0.05);
+  box-shadow: 0 0 10px rgba(21, 216, 184, 0.05);
   transition: transform 0.3ease;
 }
 
@@ -45,3 +45,6 @@
   display: block;
   margin: 0 auto;
 }
+
+.project-card img { max-width: 100%; height: auto; display: block; }
+.project-links .btn { margin-right: 8px; padding: 0.4rem 0.8rem; background:#222; color:#fff; text-decoration:none; border-radius:6px; }
